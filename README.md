@@ -65,4 +65,4 @@ On GitHub the connection string is a repository secret with the name `DATABASE_U
 
 ## Data source
 
-Weather data by [Open-Meteo.com](https://open-meteo.com/), licence CC BY 4.0.
+Weather data by [Open-Meteo.com]
